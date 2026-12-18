@@ -11,7 +11,7 @@
 - Spec git 仲裁資料與邏輯
 - 本 repo 仲裁視覺與互動
 - Impl git 跟進設計定案
-- 配對以 `product-scope` 的註冊表為準
+- 依公司 `company-impact` 核對模組配對，來源為 `~/Doc/ai-company/company_control/data/products/products_registry.md`。
 
 ---
 
@@ -62,28 +62,11 @@
 
 ---
 
-## 設計錨點
+## 設計依據
 
-- 主色種子為 `#004643`
-- 底色種子為 `#F0EDE5`
-- 中性色採 sand 暖階
-- 紙面不得使用純白
-- 深色主題不得回冷灰
-- Light 是預設主題
-- 系統字基準為 14px
-- 版面使用 4px 網格
-- 圓角採 4px 6px 8px
-- elevation 採三階
-
----
-
-## 設計待辦
-
-- login screen 已定案：`30_screens/no7_login_screen/`，login／register 兩 variant，供 impl 逐名對齊
-- AddViewForm 日曆選用設定入口已由 impl 端接上（既有 Select 元件組裝），design 未另立專屬工件
-- ListScreen 篩選按鈕點擊後的條件編輯面板已定案：比照既有 `ColumnConfigPanel` 模式，錨定按鈕下方 absolute 定位、點外部收合，不開新的 popover 元件；面板內每列一個條件（欄位下拉＋值輸入＋移除鈕），「新增條件」／「套用」／「取消」三顆按鈕，開啟時帶入目前已套用條件；後端 `FilterCondition` 只認 `equals`、多條件全 AND，面板不呈現不存在的運算子選項。量體屬既有 impl 自訂範圍，design 不另立專屬 JSX 工件（比照 AddViewForm 前例）
-- 篩選入口與已套用條件展示已定案，可先實作，不必等面板
-- workflow 轉換規則管理畫面已定案：`30_screens/no8_workflow_transition_screen/`，左欄選工單型別、右側狀態／轉換／結案原因三區塊，供 impl 逐名對齊
+- [設計基準](project/10_foundations/README.md)說明主題、色階、字體與版面來源。
+- [畫面與互動決議](project/30_screens/README.md)涵蓋登入、篩選、日曆選用及工作流程，並說明哪些互動沿用現有元件。
+- 篩選條件和流程轉換由工單規格決定。實作狀態查開發 Git，工作追蹤留公司專案管理目錄。
 
 ---
 
